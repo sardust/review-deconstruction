@@ -1,6 +1,7 @@
 # review-deconstruction
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![License: MITNA-1.0](https://img.shields.io/badge/license-MITNA--1.0-E11D48)](LICENSE)
 
 ## 这是什么？/ What is this?
 
@@ -54,6 +55,6 @@ Download `dist/review-deconstruction.zip` and import it via WorkBuddy's skill ma
 
 ## License
 
-This project is released under the [MITNC-1.0 License](LICENSE).
+This project is released under both [MITNC-1.1 and MITNA-1.0](LICENSE), which apply simultaneously (AND).
 
 Copyright (c) 2026 sardust
